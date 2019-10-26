@@ -5,12 +5,12 @@ BOUNTY
 2. Ricky Anwar
 
 Unique CV:
-1. Aji
-2. Anwar
-3. Yudha
-4. -
-5. -
-6. -
+1. L. Yudha rahmani karnaen
+2. Ari purnama aji
+3. Anwar
+4. Addin gama
+5. Agung eka saputra
+6. Ahmad zafrullah
 7. -
 8. -
 
